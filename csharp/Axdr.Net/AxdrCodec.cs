@@ -1,4 +1,4 @@
-using System;
+﻿using System;
 using System.Text;
 
 namespace Axdr
@@ -20,20 +20,19 @@ namespace Axdr
         /// Разбирает ровно одно значение A-XDR. Лишние байты после значения считаются ошибкой.
         /// </summary>
         /// <exception cref="AxdrException">Данные некорректны.</exception>
-        public static AxdrValue Parse(byte[] data)
+        public static AxdrValue Parse(byte[] data, uint length = 0)
         {
             if (data == null)
             {
                 throw new ArgumentNullException(nameof(data));
             }
             NativeMethods.EnsureCompatible();
-            NativeMethods.Check(NativeMethods.axdr_parse(data, (uint)data.Length, out ValueHandle handle));
+            NativeMethods.Check(NativeMethods.axdr_parse(data, length == 0 ? (uint)data.Length : length, out ValueHandle handle));
             using (handle)
             {
                 return AxdrValue.FromNative(handle.DangerousGetHandle());
             }
         }
-
         /// <summary>Разбирает hex-строку (пробелы допустимы), например "02 03 12 00 0A".</summary>
         public static AxdrValue ParseHex(string hex) => Parse(FromHex(hex));
 

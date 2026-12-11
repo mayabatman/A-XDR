@@ -1,4 +1,4 @@
-#pragma once
+﻿#pragma once
 // Парсер A-XDR (DLMS/COSEM, IEC 62056-6-2) на C++17.
 // Сборка: g++ -std=c++17 -Wall -Wextra -O2 axdr_parser.cpp -o axdr_parser
 // Запуск: ./axdr_parser "02 03 12 00 0A 09 03 41 42 43 11 05"

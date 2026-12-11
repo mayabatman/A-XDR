@@ -12,4 +12,10 @@
     <Description>Обёртка над нативной библиотекой axdr (A-XDR, DLMS/COSEM)</Description>
   </PropertyGroup>
 
+  <ItemGroup>
+    <None Update="Resources\dll\axdr.dll">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
 </Project>

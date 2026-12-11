@@ -1,4 +1,4 @@
-using System;
+﻿using System;
 using System.Runtime.InteropServices;
 using System.Text;
 
@@ -39,7 +39,7 @@ namespace Axdr
     internal static class NativeMethods
     {
         // Windows: axdr.dll, Linux: libaxdr.so, macOS: libaxdr.dylib (имя подбирается автоматически).
-        private const string LibraryName = "axdr";
+        private const string LibraryName = "Resources/dll/axdr";
         private const int ExpectedMajorVersion = 1;
 
         private static volatile bool versionChecked;
