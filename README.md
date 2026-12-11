@@ -1,4 +1,4 @@
-# axdr: A-XDR (DLMS/COSEM) как DLL для C#
+# A-XDR (DLMS/COSEM) как DLL для C#
 
 ```
 include/axdr_parser.h     C++-ядро (header-only): разбор и кодирование A-XDR
