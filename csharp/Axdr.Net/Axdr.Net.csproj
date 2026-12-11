@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net4.8</TargetFramework>
+    <AssemblyName>Axdr.Net</AssemblyName>
+    <RootNamespace>Axdr</RootNamespace>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <Version>1.0.0</Version>
+    <Description>Обёртка над нативной библиотекой axdr (A-XDR, DLMS/COSEM)</Description>
+  </PropertyGroup>
+
+</Project>

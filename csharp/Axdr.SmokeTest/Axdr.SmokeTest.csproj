@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net4.8</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <UseAppHost>false</UseAppHost>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Axdr.Net\Axdr.Net.csproj" />
+  </ItemGroup>
+
+  <!-- Путь к нативной библиотеке: dotnet build -p:AxdrNativeLibrary=C:\path\to\axdr.dll -->
+  <ItemGroup Condition="'$(AxdrNativeLibrary)' != ''">
+    <None Include="$(AxdrNativeLibrary)" Link="%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+</Project>
